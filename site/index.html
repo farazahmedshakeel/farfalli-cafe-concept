@@ -56,8 +56,8 @@
         </a>
       </div>
       <figure class="hero-art">
-        <img src="assets/hero.webp" srcset="assets/hero-small.webp 760w, assets/hero.webp 1400w" sizes="(max-width: 740px) 94vw, 52vw" width="1400" height="1050" fetchpriority="high" alt="صورة توضيحية لبيتزا بالريحان على طاولة بلون ترابي" data-en-alt="Illustrative photograph of basil-topped pizza on an earthy table">
-        <figcaption data-en="Illustrative image">صورة توضيحية</figcaption>
+        <img src="assets/photos/margherita.webp" srcset="assets/photos/margherita-small.webp 780w, assets/photos/margherita.webp 2048w" sizes="(max-width: 740px) 94vw, 50vw" width="2048" height="1365" fetchpriority="high" alt="بيتزا مارغريتا نابولية من قائمة فارفيلي، بعجينة مرتفعة الأطراف" data-en-alt="Neapolitan Margherita pizza from Farfalli’s menu, with a raised crust">
+        <figcaption data-en="Neapolitan Margherita · Farfalli menu">مارغريتا نابولية · قائمة فارفيلي</figcaption>
       </figure>
     </section>
 
@@ -68,46 +68,95 @@
             <p class="eyebrow"><span class="marker" aria-hidden="true"></span><span data-en="MENU HIGHLIGHTS">مختارات من القائمة</span></p>
             <h2 id="menu-title" tabindex="-1" data-en="From the kitchen &amp; café">من المطبخ والكافيه</h2>
           </div>
-          <p data-en="A few dishes and drinks mentioned in local listings. Call Farfalli for the current menu and prices.">أطباق ومشروبات وردت في دليل محلي. تواصل مع فارفيلي لمعرفة القائمة والأسعار الحالية.</p>
+          <p data-en="See a selection of Farfalli’s dishes and café drinks. For prices and availability, check the restaurant’s menu or call ahead.">تعرّف على مختارات من أطباق فارفيلي ومشروبات الكافيه. للأسعار والتوفّر، راجع قائمة المطعم أو اتصل قبل الزيارة.</p>
         </div>
 
         <div id="filters" class="filters" role="group" aria-label="تصفية مختارات القائمة" data-en-label="Filter menu highlights" hidden>
           <button type="button" data-filter="all" aria-pressed="true" data-en="All">الكل</button>
           <button type="button" data-filter="pizza" aria-pressed="false" data-en="Pizza">بيتزا</button>
           <button type="button" data-filter="pasta" aria-pressed="false" data-en="Pasta">باستا</button>
+          <button type="button" data-filter="kitchen" aria-pressed="false" data-en="Kitchen">المطبخ</button>
           <button type="button" data-filter="cafe" aria-pressed="false" data-en="Café">الكافيه</button>
         </div>
         <p id="filter-status" class="visually-hidden" role="status"></p>
 
         <div id="highlights" class="highlights">
           <article class="dish" data-category="pizza">
-            <img src="assets/pizza.webp" width="540" height="916" alt="" loading="lazy">
+            <img src="assets/photos/burrata-pizza.webp" width="1040" height="693" alt="" loading="lazy">
             <div class="dish-body">
               <span class="dish-category" data-en="PIZZA">بيتزا</span>
-              <h3 data-en="Pepperoni &amp; Primavera">بيبروني وبريمافيرا</h3>
-              <p data-en="A pizza pairing mentioned in the local dining guide.">مزيج بيتزا ذكره دليل المطاعم المحلي.</p>
+              <h3 data-en="Neapolitan Burrata">بيتزا البوراتا النابولية</h3>
+              <p data-en="Burrata, greens and cherry tomatoes over a Neapolitan crust.">بوراتا وخضار وطماطم كرزية على عجينة نابولية.</p>
             </div>
           </article>
           <article class="dish" data-category="pasta">
-            <img src="assets/pasta.webp" width="540" height="921" alt="" loading="lazy">
+            <img src="assets/photos/pollo.webp" width="1040" height="693" alt="" loading="lazy">
             <div class="dish-body">
               <span class="dish-category" data-en="PASTA">باستا</span>
               <h3 data-en="Farfalli di Pollo">فارفيلي دي بولو</h3>
-              <p data-en="A chicken pasta. Alfredo is also mentioned in the local guide.">باستا بالدجاج. ويذكر الدليل المحلي باستا ألفريدو أيضًا.</p>
+              <p data-en="Farfalli’s chicken pasta, pictured with toasted bread.">باستا فارفيلي بالدجاج، تظهر في الصورة مع خبز محمّص.</p>
             </div>
           </article>
           <article class="dish" data-category="cafe">
-            <img src="assets/cafe.webp" width="540" height="912" alt="" loading="lazy">
+            <img src="assets/photos/cappuccino.webp" width="750" height="422" alt="" loading="lazy">
             <div class="dish-body">
               <span class="dish-category" data-en="CAFÉ">الكافيه</span>
-              <h3 data-en="Hot drinks &amp; mojitos">مشروبات ساخنة وموهيتو</h3>
-              <p data-en="Hot and cold drinks are mentioned in the local guide.">يذكر الدليل المحلي مشروبات ساخنة وباردة.</p>
+              <h3 data-en="Cappuccino">كابتشينو</h3>
+              <p data-en="A hot coffee from the café menu.">قهوة ساخنة من قائمة الكافيه.</p>
+            </div>
+          </article>
+          <article class="dish" data-category="kitchen">
+            <img src="assets/photos/salad.webp" width="1040" height="693" alt="" loading="lazy">
+            <div class="dish-body">
+              <span class="dish-category" data-en="KITCHEN">المطبخ</span>
+              <h3 data-en="Farfalli Salad">سلطة فارفيلي</h3>
+              <p data-en="A salad with greens, tomatoes and shaved cheese.">سلطة بالخضار والطماطم وشرائح الجبن.</p>
+            </div>
+          </article>
+          <article class="dish" data-category="pasta">
+            <img src="assets/photos/alfredo.webp" width="1040" height="693" alt="" loading="lazy">
+            <div class="dish-body">
+              <span class="dish-category" data-en="PASTA">باستا</span>
+              <h3 data-en="Fettuccine Alfredo">فتوتشيني ألفريدو</h3>
+              <p data-en="Fettuccine tossed in Alfredo sauce.">فتوتشيني بصلصة ألفريدو.</p>
+            </div>
+          </article>
+          <article class="dish" data-category="cafe">
+            <img src="assets/photos/mojito.webp" width="750" height="500" alt="" loading="lazy">
+            <div class="dish-body">
+              <span class="dish-category" data-en="CAFÉ">الكافيه</span>
+              <h3 data-en="Mojito">موهيتو</h3>
+              <p data-en="Served cold, with citrus and mint in the menu photo.">مشروب بارد يظهر في صورة القائمة مع الحمضيات والنعناع.</p>
+            </div>
+          </article>
+          <article class="dish" data-category="kitchen">
+            <img src="assets/photos/arancini.webp" width="1040" height="693" alt="" loading="lazy">
+            <div class="dish-body">
+              <span class="dish-category" data-en="KITCHEN">المطبخ</span>
+              <h3 data-en="Arancini">أرانشيني</h3>
+              <p data-en="Italian rice balls from the starters menu.">كرات أرز إيطالية من قائمة المقبلات.</p>
+            </div>
+          </article>
+          <article class="dish" data-category="kitchen">
+            <img src="assets/photos/salmon.webp" width="1040" height="693" alt="" loading="lazy">
+            <div class="dish-body">
+              <span class="dish-category" data-en="KITCHEN">المطبخ</span>
+              <h3 data-en="Grilled Salmon">سالمون مشوي</h3>
+              <p data-en="Pictured with rice, vegetables and sauce.">يظهر في الصورة مع الأرز والخضار والصلصة.</p>
+            </div>
+          </article>
+          <article class="dish" data-category="cafe">
+            <img src="assets/photos/iced-latte.webp" width="750" height="500" alt="" loading="lazy">
+            <div class="dish-body">
+              <span class="dish-category" data-en="CAFÉ">الكافيه</span>
+              <h3 data-en="Iced Spanish Latte">آيس سبانش لاتيه</h3>
+              <p data-en="An iced coffee from the café menu.">قهوة باردة من قائمة الكافيه.</p>
             </div>
           </article>
         </div>
         <div class="menu-note">
-          <span data-en="AI-generated images are illustrative, not photos of the actual dishes.">الصور مولّدة بالذكاء الاصطناعي للتوضيح وليست صورًا للأطباق الفعلية.</span>
-          <a href="https://besteaterys.com/%d9%85%d8%b7%d8%b9%d9%85-%d9%81%d8%a7%d8%b1%d9%81%d9%8a%d9%84%d9%8a-%d8%a7%d9%84%d8%a5%d9%8a%d8%b7%d8%a7%d9%84%d9%8a-%d8%a7%d8%a8%d9%87%d8%a7/" target="_blank" rel="noopener noreferrer"><span data-en="Local dining guide">دليل المطاعم المحلي</span><svg class="icon tiny" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <span data-en="Dish and drink photos are from Farfalli’s FineDine menu.">صور الأطباق والمشروبات من قائمة فارفيلي على FineDine.</span>
+          <a href="https://qr.finedinemenu.com/farfyly/menu/64cfe4e978ffb800146315d2" target="_blank" rel="noopener noreferrer"><span data-en="Open the full menu on FineDine">القائمة الكاملة على FineDine</span><svg class="icon tiny" aria-hidden="true"><use href="#i-external"/></svg></a>
         </div>
       </div>
     </section>
@@ -125,8 +174,8 @@
           <p class="hours"><svg class="icon tiny" aria-hidden="true"><use href="#i-clock"/></svg><span data-en="Call ahead to confirm opening hours.">اتصل قبل الزيارة للتأكّد من أوقات العمل.</span></p>
         </div>
         <figure class="location-art">
-          <img src="assets/neighborhood.svg" width="600" height="350" alt="" loading="lazy">
-          <figcaption><span data-en="AL ARIN · ABHA">العرين · أبها</span><small data-en="Decorative illustration">رسم توضيحي</small></figcaption>
+          <img src="assets/photos/interior.webp" width="1280" height="598" alt="إطلالة من الطابق العلوي على الجزء الداخلي من فارفيلي" data-en-alt="View over Farfalli’s interior from an upper level" loading="lazy">
+          <figcaption><span data-en="INSIDE FARFALLI">داخل فارفيلي</span><small data-en="Photo: Tripadvisor listing">الصورة: صفحة المطعم على Tripadvisor</small></figcaption>
         </figure>
       </div>
     </section>
