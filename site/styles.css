@@ -25,6 +25,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.65 var(--
 ::selection{background:#edc1ad;color:var(--ink)}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;cursor:pointer}
+a,button{-webkit-tap-highlight-color:#841f1b26}
 a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 footer a:focus-visible{outline-color:#ffcab5}
 img{display:block;width:100%;max-width:100%;height:auto}
@@ -156,5 +157,10 @@ address{font-style:normal;color:var(--muted);margin-block-start:.65rem}
   .filters button{min-width:3.69rem;padding-inline:.66rem}
   .dish img{aspect-ratio:1.82}
   .button{min-height:48px;gap:.46rem;padding-inline:.8rem}
+}
+@media(max-width:352px){
+  :lang(en) .hero h1{font-size:2.84rem}
+  .actions{gap:.42rem}
+  .button{padding-inline:.62rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
